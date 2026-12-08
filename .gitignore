@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.exr
+*.wav
+*.mp4
+!future_city_walk.mp4
+*.mkv
+*.blend
+frames/
+sky.jpg
